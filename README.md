@@ -1,4 +1,4 @@
-# welcome to my website : Ndi24.github.io
+# welcome to my website : Didi-Ez.github.io
 # By: Ndi24
 # 2026
 
